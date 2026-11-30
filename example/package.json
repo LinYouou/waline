@@ -4,5 +4,12 @@
   "private": true,
   "dependencies": {
     "@waline/vercel": "latest"
+  },
+  "pnpm": {
+  "onlyBuiltDependencies": [
+      "core-js-pure",
+      "esbuild"
+    ]
   }
 }
+
